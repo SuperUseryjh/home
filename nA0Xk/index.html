@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>啊？</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Courier New', monospace;
+    background: #07070c;
+    color: #b0b0c0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .container { text-align: center; padding: 2rem; max-width: 460px; }
+  h1 {
+    font-size: 1.2rem;
+    letter-spacing: 0.3em;
+    margin-bottom: 1.2rem;
+    color: #5a7a9a;
+    font-weight: 300;
+  }
+  p.desc { font-size: 0.8rem; color: #4a5a6a; line-height: 2; margin-bottom: 1.6rem; }
+  .qr-wrap { display: inline-block; transform: rotate(-2.5deg); opacity: 0.72; transition: opacity 0.3s, transform 0.3s; }
+  .qr-wrap:hover { opacity: 1; transform: rotate(0deg); }
+  .qr-wrap img {
+    display: block;
+    width: 168px;
+    height: 168px;
+    image-rendering: pixelated;
+    border: 1px solid #1a1a28;
+    border-radius: 4px;
+  }
+  .tail { margin-top: 1.8rem; font-size: 0.72rem; color: #2f3a46; letter-spacing: 0.15em; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>这里什么都没有</h1>
+  <p class="desc">
+    你说得对，但这页面确实没写什么。<br>
+    只有一张不知道谁的图。
+  </p>
+  <div class="qr-wrap" title="?">
+    <img src="./qr.png" alt="?" draggable="false">
+  </div>
+  <div class="tail">别问我，我也不道啊</div>
+</div>
+<!-- 有些东西不是用来看的，是用来扫的 -->
+</body>
+</html>
